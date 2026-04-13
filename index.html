@@ -1,238 +1,315 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>CYBERCORE STORE | Componentes y Tecnología</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <header class="main-header">
-    <div class="container">
-        <div class="logo">
-            <a href="#">NITRO<span>GEN</span></a>
-        </div>
-        <nav class="nav-menu">
-            <ul>
-                <li><a href="#">Garaje</a></li>
-                <li><a href="#">Circuitos</a></li>
-                <li><a href="#">Escudería</a></li>
-                <li><a href="#">Tienda</a></li>
-            </ul>
-        </nav>
-        <div class="header-action">
-            <a href="#" class="btn-cta">PILOTAR</a>
-        </div>
-    </div>
-</header>
-
-<section class="hero">
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-        <span class="badge">Temporada 2026</span>
-        <h1>DOMINA EL <span>ASFALTO</span></h1>
-        <p>Siente la potencia bruta y la velocidad extrema. Únete a la élite de las carreras clandestinas y profesionales.</p>
-        <div class="hero-buttons">
-            <a href="#" class="btn-primary">VER AUTOS</a>
-            <a href="#" class="btn-secondary">UNIRSE AL CLUB</a>
-        </div>
-    </div>
-</section>
-
-<section class="about">
-    <div class="container about-flex">
-        <div class="about-image">
-            <img src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&q=80&w=1000" alt="Motor de alto rendimiento">
-            <div class="experience-badge">
-                <span class="years">15</span>
-                <span class="text">Años en el Circuito</span>
+    <header class="header">
+        <div class="container header-nav">
+            <div class="logo">CYBER<span>CORE</span></div>
+            <nav class="menu">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#tienda">Tienda</a></li>
+                    <li><a href="#ofertas">Ofertas</a></li>
+                    <li><a href="#soporte">Soporte</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="cart-container">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count">0</span>
+                </div>
+                <a href="#" class="btn-account">MI CUENTA</a>
             </div>
         </div>
+    </header>
 
-        <div class="about-text">
-            <span class="subtitle">// QUIÉNES SOMOS</span>
-            <h2>NUESTRA <span>INGENIERÍA</span></h2>
-            <p>Nacimos en los garajes más exigentes de la ciudad. Lo que comenzó como una pasión por la velocidad, se convirtió en la escudería líder de carreras clandestinas y profesionales.</p>
+    <section id="inicio" class="hero">
+        <div class="container hero-content">
+            <span class="tag">UPGRADE YOUR SYSTEM</span>
+            <h1>TU ARSENAL <span>TECNOLÓGICO</span></h1>
+            <p>Desde el tornillo más pequeño hasta la estación de trabajo más potente. Todo en un solo lugar.</p>
+            <div class="hero-btns">
+                <a href="#tienda" class="btn-main">COMPRAR AHORA</a>
+                <a href="#ofertas" class="btn-sec">VER REBAJAS</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="tienda" class="section">
+        <div class="container">
+            <span class="tag" style="text-align: center; display: block;">INVENTARIO ACTUALIZADO</span>
+            <h2 style="text-align: center; margin-bottom: 50px;">CATÁLOGO DE <span>PRODUCTOS</span></h2>
             
-            <div class="stats">
-                <div class="stat-item">
-                    <h3>MISIÓN</h3>
-                    <p>Llevar el rendimiento del motor al límite absoluto, rompiendo récords en cada pista.</p>
-                </div>
-                <div class="stat-item">
-                    <h3>VISIÓN</h3>
-                    <p>Ser la red global más grande para pilotos que buscan gloria y adrenalina pura.</p>
-                </div>
-            </div>
-
-            <ul class="values">
-                <li><i class="dot"></i> Precisión de Cirujano</li>
-                <li><i class="dot"></i> Lealtad al Equipo</li>
-                <li><i class="dot"></i> Obsesión por la Victoria</li>
-            </ul>
-        </div>
-    </div>
-</section>
-
-<section class="services">
-    <div class="container">
-        <div class="services-header">
-            <span class="subtitle">// HIGH PERFORMANCE</span>
-            <h2>NUESTROS <span>SERVICIOS</span></h2>
-        </div>
-
-        <div class="services-grid">
-            <div class="service-card">
-                <div class="card-icon">⚡</div>
-                <h3>Tuning de Motor</h3>
-                <p>Reprogramación de ECU y optimización de flujo de aire para exprimir hasta el último caballo de fuerza.</p>
-                <a href="#" class="service-link">Ver detalles +</a>
-            </div>
-
-            <div class="service-card active">
-                <div class="card-icon">🏎️</div>
-                <h3>Body Kit Aero</h3>
-                <p>Diseño de fibra de carbono a medida: alerones, difusores y faldones para máxima carga aerodinámica.</p>
-                <a href="#" class="service-link">Ver detalles +</a>
-            </div>
-
-            <div class="service-card">
-                <div class="card-icon">🔥</div>
-                <h3>Nitro & Turbo</h3>
-                <p>Instalación de sistemas de inducción forzada y kits de óxido nitroso para aceleración extrema.</p>
-                <a href="#" class="service-link">Ver detalles +</a>
-            </div>
-
-            <div class="service-card">
-                <div class="card-icon">🛠️</div>
-                <h3>Mecánica Pro</h3>
-                <p>Mantenimiento preventivo en condiciones de alta presión y preparación para circuitos cerrados.</p>
-                <a href="#" class="service-link">Ver detalles +</a>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="testimonials">
-    <div class="container">
-        <div class="section-header">
-            <span class="subtitle">// RADIO DE BOXES</span>
-            <h2>REPUTACIÓN EN LA <span>PISTA</span></h2>
-        </div>
-
-        <div class="testimonials-grid">
-            <div class="testimonial-card">
-                <div class="quote-icon">"</div>
-                <p class="feedback">"El tuning de motor que le hicieron a mi GT-R es de otro planeta. Gané la última carrera nocturna por 3 segundos de ventaja. Son los mejores."</p>
-                <div class="driver-info">
-                    <img src="https://i.pravatar.cc/100?img=11" alt="Piloto" class="driver-img">
-                    <div class="driver-details">
-                        <h4>Alex "Nitro" Rossi</h4>
-                        <span>Piloto de Drift</span>
+            <div class="portfolio-grid">
+                
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="image/xdd.jpg" alt="GPU">
+                        <span class="badge">TOP VENTAS</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Hardware</span>
+                        <h4>RTX Cyber 5090 Ti</h4>
+                        <p class="price">$1,299.00</p>
+                        <button class="btn-add">AÑADIR AL CARRITO</button>
                     </div>
                 </div>
-            </div>
 
-            <div class="testimonial-card">
-                <div class="quote-icon">"</div>
-                <p class="feedback">"No confío mi suspensión a nadie más. La precisión en las curvas ahora es absoluta. La ingeniería de NitroGen no tiene competencia."</p>
-                <div class="driver-info">
-                    <img src="https://i.pravatar.cc/100?img=12" alt="Piloto" class="driver-img">
-                    <div class="driver-details">
-                        <h4>Sarah V.</h4>
-                        <span>Corredora de Resistencia</span>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.pexels.com/photos/18105/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=800" alt="Laptop">
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Computación</span>
+                        <h4>UltraBook Zen X</h4>
+                        <p class="price">$950.00</p>
+                        <button class="btn-add">AÑADIR AL CARRITO</button>
                     </div>
                 </div>
-            </div>
 
-            <div class="testimonial-card">
-                <div class="quote-icon">"</div>
-                <p class="feedback">"Desde que instalaron el kit de fibra de carbono, el coche se pega al asfalto como si tuviera imanes. Estética y rendimiento 10/10."</p>
-                <div class="driver-info">
-                    <img src="https://i.pravatar.cc/100?img=33" alt="Piloto" class="driver-img">
-                    <div class="driver-details">
-                        <h4>Marcus Thorne</h4>
-                        <span>Street Racer Elite</span>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.pexels.com/photos/2115256/pexels-photo-2115256.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mouse">
+                        <span class="badge sale">OFERTA</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Periféricos</span>
+                        <h4>Neon Grip Wireless</h4>
+                        <p class="price">$59.99 <span class="old-p">$80</span></p>
+                        <button class="btn-add">AÑADIR AL CARRITO</button>
                     </div>
                 </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.pexels.com/photos/777001/pexels-photo-777001.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Monitor">
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Pantallas</span>
+                        <h4>Curved 4K 144Hz</h4>
+                        <p class="price">$420.00</p>
+                        <button class="btn-add">AÑADIR AL CARRITO</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.pexels.com/photos/2582937/pexels-photo-2582937.jpeg?auto=compress&cs=tinysrgb&w=800" alt="RAM">
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Hardware</span>
+                        <h4>64GB DDR5 Fury RGB</h4>
+                        <p class="price">$210.00</p>
+                        <button class="btn-add">AÑADIR AL CARRITO</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="image/6148033-800-auto.webp" alt="Impresora">
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Oficina</span>
+                        <h4>Cyber-Jet 3D Printer</h4>
+                        <p class="price">$550.00</p>
+                        <button class="btn-add">AÑADIR AL CARRITO</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.pexels.com/photos/3587478/pexels-photo-3587478.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Headphones">
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Audio</span>
+                        <h4>Sonic Core ANC</h4>
+                        <p class="price">$180.00</p>
+                        <button class="btn-add">AÑADIR AL CARRITO</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.pexels.com/photos/4523000/pexels-photo-4523000.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Console">
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Gaming</span>
+                        <h4>Nexus S Edition</h4>
+                        <p class="price">$499.00</p>
+                        <button class="btn-add">AÑADIR AL CARRITO</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.pexels.com/photos/2106216/pexels-photo-2106216.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Teclado">
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Periféricos</span>
+                        <h4>Cyber-Type Mechanical</h4>
+                        <p class="price">$115.00</p>
+                        <button class="btn-add">AÑADIR AL CARRITO</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="image/xd.jpg" alt="SSD">
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Almacenamiento</span>
+                        <h4>NVMe 2TB Gen 5</h4>
+                        <p class="price">$160.00</p>
+                        <button class="btn-add">AÑADIR AL CARRITO</button>
+                    </div>
+                </div>
+
             </div>
         </div>
-    </div>
-</section>
-
-<section class="portfolio">
+    </section>
+    <section id="ofertas" class="section ofertas-box">
     <div class="container">
-        <div class="section-header">
-            <span class="subtitle">// EL GARAJE</span>
-            <h2>PROYECTOS <span>DESTACADOS</span></h2>
+        <div class="ofertas-header">
+            <span class="tag">LIQUIDACIÓN POR TIEMPO LIMITADO</span>
+            <h2>OFERTAS <span>RELÁMPAGO</span> ⚡</h2>
+            <p>Precios de costo hasta agotar existencias. Solo para miembros de la red.</p>
         </div>
 
         <div class="portfolio-grid">
-            <div class="portfolio-item">
-                <img src="https://images.unsplash.com/photo-1542281286-9e0a16bb7366?auto=format&fit=crop&q=80&w=1000" alt="Supercar">
-                <div class="portfolio-info">
-                    <h3>Proyecto Overdrive</h3>
-                    <span>Tuning Extremo / Aerodinámica</span>
+            <div class="product-card hot-deal">
+                <div class="product-img">
+                    <img src="image/images.jpg" alt="GPU">
+                    <span class="badge sale">-40%</span>
+                </div>
+                <div class="product-info">
+                    <span class="category">Últimas Unidades</span>
+                    <h4>GPU RTX Legacy 3080</h4>
+                    <p class="price"><span class="old-p">$900</span> $540.00</p>
+                    <div class="stock-bar"><div class="fill" style="width: 15%;"></div></div>
+                    <small>Solo quedan 3 en stock</small>
+                    <button class="btn-add">APROVECHAR OFERTA</button>
                 </div>
             </div>
 
-            <div class="portfolio-item">
-                <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=1000" alt="Muscle Car">
-                <div class="portfolio-info">
-                    <h3>Dark Beast</h3>
-                    <span>Restauración / V8 Turbo</span>
+            <div class="product-card hot-deal">
+                <div class="product-img">
+                    <img src="image/ram-cpu.jpg" alt="IA">
+                    <span class="badge sale">BUNDLE</span>
+                </div>
+                <div class="product-info">
+                    <span class="category">Paquete de Inicio</span>
+                    <h4>Starter Pack Pro: CPU + RAM</h4>
+                    <p class="price"><span class="old-p">$450</span> $299.00</p>
+                    <div class="stock-bar"><div class="fill" style="width: 40%;"></div></div>
+                    <small>Quedan 12 paquetes</small>
+                    <button class="btn-add">AÑADIR AL CARRITO</button>
                 </div>
             </div>
 
-            <div class="portfolio-item">
-                <img src="https://images.unsplash.com/photo-1594735292964-9c447a1103ad?auto=format&fit=crop&q=80&w=1000" alt="F1 Car">
-                <div class="portfolio-info">
-                    <h3>Fórmula Elite</h3>
-                    <span>Optimización de Telemetría</span>
+            <div class="product-card hot-deal">
+                <div class="product-img">
+                    <img src="https://images.pexels.com/photos/1706694/pexels-photo-1706694.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Audio">
+                    <span class="badge sale">-50%</span>
                 </div>
-            </div>
-
-            <div class="portfolio-item">
-                <img src="https://images.unsplash.com/photo-1603584173870-7f1ef91006a8?auto=format&fit=crop&q=80&w=1000" alt="JDM Style">
-                <div class="portfolio-info">
-                    <h3>Night Drifter</h3>
-                    <span>Configuración Drift Pro</span>
-                </div>
-            </div>
-
-            <div class="portfolio-item">
-                <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&q=80&w=1000" alt="Engine">
-                <div class="portfolio-info">
-                    <h3>Heart of Steel</h3>
-                    <span>Forjado de Motor</span>
-                </div>
-            </div>
-
-            <div class="portfolio-item">
-                <img src="https://images.unsplash.com/photo-1549239105-2ce3c56378ba?auto=format&fit=crop&q=80&w=1000" alt="Race track">
-                <div class="portfolio-info">
-                    <h3>Monaco Setup</h3>
-                    <span>Ajuste de Suspensión</span>
+                <div class="product-info">
+                    <span class="category">Audio Premium</span>
+                    <h4>Bocinas Sonic Surround 5.1</h4>
+                    <p class="price"><span class="old-p">$300</span> $149.99</p>
+                    <div class="stock-bar"><div class="fill" style="width: 10%;"></div></div>
+                    <small>¡Última unidad!</small>
+                    <button class="btn-add">APROVECHAR OFERTA</button>
                 </div>
             </div>
         </div>
     </div>
 </section>
 
-    <div class="blog">
+<section id="soporte" class="section">
+    <div class="container">
+        <div class="support-grid">
+            
+            <div class="support-info">
+                <span class="tag">CENTRO DE CONTROL</span>
+                <h2>SOPORTE <span>TÉCNICO</span></h2>
+                <p>¿Problemas con tu hardware o dudas sobre tu pedido? Nuestro equipo de ingenieros está en línea.</p>
+                
+                <div class="system-status">
+                    <div class="status-item">
+                        <span class="dot green"></span> Servidores: ONLINE
+                    </div>
+                    <div class="status-item">
+                        <span class="dot green"></span> Logística: OPERATIVA
+                    </div>
+                </div>
 
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <h4>¿Cuánto tarda el envío?</h4>
+                        <p>De 24 a 48 horas mediante transporte con blindaje electromagnético.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>¿Tienen garantía?</h4>
+                        <p>Todos nuestros productos cuentan con 3 años de garantía CyberCore contra fallos de fábrica.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form support-card">
+                <form id="techForm">
+                    <div class="form-group">
+                        <label>ID DE PEDIDO</label>
+                        <input type="text" placeholder="#CC-9900X" required>
+                    </div>
+                    <div class="form-group">
+                        <label>TIPO DE CONSULTA</label>
+                        <select class="cyber-select">
+                            <option>Problema Técnico</option>
+                            <option>Estado de Envío</option>
+                            <option>Devolución / Garantía</option>
+                            <option>Consulta de Compatibilidad</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>DESCRIPCIÓN DEL INCIDENTE</label>
+                        <textarea rows="4" placeholder="Ej: Mi GPU emite luces rojas constantes..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">ABRIR TICKET DE SOPORTE</button>
+                </form>
+            </div>
+
+        </div>
     </div>
+</section>
 
-    <div class="formulario">
 
-    </div>
+    <footer class="footer">
+        <div class="container">
+            <div class="logo">CYBER<span>CORE</span></div>
+            <p>Tu proveedor de hardware de confianza desde 2026.</p>
+            <div class="payments">💳 💵 ₿</div>
+        </div>
+    </footer>
 
-    <div class="footer">
-
-    </div>
-
-    <script src="js/js/script.js"></script>
-
+    <script>
+        // Navegación suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
 </body>
 </html>
